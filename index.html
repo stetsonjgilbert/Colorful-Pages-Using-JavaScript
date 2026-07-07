@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<body>
+    <div id="flex-container" class="container">
+        <div id="item-1" class="item"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, praesentium? Qui modi magnam similique amet. Repellat odio ad, maxime sint cum molestias nisi aut quaerat, eligendi atque voluptas quisquam nesciunt!</div>
+        <div id="item-2" class="item"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam at delectus dolorem repudiandae iusto distinctio molestiae architecto suscipit odio, laborum sit facere porro odit, voluptate repellendus minima maxime ipsum quasi?</div>
+        <div id="item-3" class="item"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias provident, rem, esse aut asperiores reprehenderit, sequi explicabo quasi nobis quis fugit possimus! Nihil fuga nisi dolorem, nemo quas voluptatem quod.</div>
+    </div>
+    <style>
+        *{
+            margin: 0px;
+            border: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+        }
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+        }
+        .item {
+            padding: 30px;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-width: 4px;
+            width: 500px;
+            height: 500px;
+        }
+    </style>
+    <script>
+        const container = document.querySelector("#flex-container");
+        const item1 = document.querySelector("#item-1");
+        const item2 = document.querySelector("#item-2");
+        const item3 = document.querySelector("#item-3");
+
+        container.style.backgroundColor = "blue";
+        container.style.border = "15px dashed black";
+        container.style.borderColor = "black";
+
+        item1.style.backgroundColor = "red";
+        item1.style.borderStyle = "dashed";
+        item1.style.borderColor = "green";
+        item1.style.borderRadius = "10px";
+
+        item2.style.backgroundColor = "red";
+        item2.style.borderStyle = "dashed";
+        item2.style.borderColor = "green";
+        item2.style.borderRadius = "10px";
+
+        item3.style.backgroundColor = "red";
+        item3.style.borderStyle = "dashed";
+        item3.style.borderColor = "green";
+        item3.style.borderRadius = "10px";
+    </script>
+</body>
+</html>
